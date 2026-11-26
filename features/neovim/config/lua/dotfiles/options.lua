@@ -30,6 +30,9 @@ opt.termguicolors = true
 opt.background = "dark" -- colorschemes that can be light or dark will be made dark
 opt.signcolumn = "yes"  -- show sign column so that text doesn't shift
 
+-- mouse
+opt.mousescroll = "ver:1,hor:1" -- scroll one line/column at a time with the mouse wheel
+
 -- backspace
 opt.backspace = "indent,eol,start" -- allow backspace on indent, end of line, or insert mode start position
 
